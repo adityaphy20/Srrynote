@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sorry, Astuti</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(135deg, #fff1f2, #eff6ff);
+      font-family: system-ui, -apple-system, sans-serif;
+      padding: 20px;
+      color: #1f2937;
+    }
+    .card {
+      max-width: 460px;
+      width: 100%;
+      background: #ffffff;
+      border-radius: 22px;
+      padding: 32px 24px;
+      box-shadow: 0 18px 40px rgba(15, 23, 42, 0.1);
+      text-align: center;
+    }
+    .tag {
+      display: inline-block;
+      font-size: 0.85rem;
+      background: #ffe4e6;
+      color: #be123c;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+      font-weight: 600;
+    }
+    h1 {
+      font-size: 1.75rem;
+      margin-bottom: 14px;
+      color: #111827;
+    }
+    p {
+      line-height: 1.7;
+      margin-bottom: 22px;
+      font-size: 1rem;
+      color: #374151;
+    }
+    .btns {
+      display: flex;
+      gap: 10px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    button {
+      border: none;
+      border-radius: 999px;
+      padding: 11px 18px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .yes {
+      background: #e11d48;
+      color: #ffffff;
+    }
+    .time {
+      background: #f3f4f6;
+      color: #1f2937;
+    }
+    #reply {
+      margin-top: 18px;
+      font-weight: 600;
+      color: #0f766e;
+      min-height: 24px;
+      font-size: 0.95rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="tag">For Astuti</div>
+    <h1>Sorry, Astuti</h1>
+    <p>
+      Astuti, tum meri ek bahut achhi dost ho. Shayad maine anjaane mein kuch aisa bol diya jisse tumhe bura laga—mujhe khud nahi pata ki main kya bol gaya, par agar meri kisi baat se tum hurt hui ho to uske liye dil se sorry. Bilkul koi pressure nahi hai, jab tumhara mann ho tab baat kar lenge.
+    </p>
+    <div class="btns">
+      <button class="yes" onclick="setReply('Theek hai, koi baat nahi. Jab bhi ready ho tab baat kar lenge.')">Theek hai, baat karte hain</button>
+      <button class="time" onclick="setReply('Bilkul samajh gaya. Apna waqt lo, koi jaldi nahi hai.')">Thoda waqt chahiye</button>
+    </div>
+    <div id="reply"></div>
+  </div>
+  <script>
+    function setReply(text) {
+      document.getElementById('reply').textContent = text;
+    }
+  </script>
+</body>
+</html>
